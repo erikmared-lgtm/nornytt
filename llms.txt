@@ -8,6 +8,7 @@ Tydliga råd med källor och länkar till offertjämförelse.
 - Luftvärmepump → https://norvarm.se/offert.html
 
 ## Senaste artiklar
+- [Luft-luftvärmepump med direktverkande el – så samspelar de](https://nornytt.se/nyheter/2026-12-10-luftvarmepump-komplement-till-direktverkande-el.html) (2026-12-10, Luftvärmepump)
 - [Solceller och elnätet – glöm inte anmälan och mätarbytet](https://nornytt.se/nyheter/2026-12-08-solceller-anmalan-till-elnatsforetaget.html) (2026-12-08, Solceller)
 - [Luft-luftvärmepump: glöm inte att värmen ska nå hela huset](https://nornytt.se/nyheter/2026-12-07-luftvarmepump-sprida-varmen-i-huset.html) (2026-12-07, Luftvärmepump)
 - [Solceller i rätt storlek – utgå från din egen elanvändning](https://nornytt.se/nyheter/2026-12-03-solceller-ratt-storlek-efter-elanvandning.html) (2026-12-03, Solceller)
