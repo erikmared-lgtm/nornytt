@@ -8,6 +8,7 @@ Tydliga råd med källor och länkar till offertjämförelse.
 - Luftvärmepump → https://norvarm.se/offert.html
 
 ## Senaste artiklar
+- [Luftvärmepumpens ljud – tänk på placeringen av utedelen](https://nornytt.se/nyheter/2026-12-15-luftvarmepump-ljud-fran-utedelen.html) (2026-12-15, Luftvärmepump)
 - [Egen brunn: bakterier i vattnet – så läser du provsvaret](https://nornytt.se/nyheter/2026-12-14-egen-brunn-bakterier-i-brunnsvattnet.html) (2026-12-14, Egen brunn)
 - [Solceller – så kan du använda mer av solelen själv](https://nornytt.se/nyheter/2026-12-11-solceller-anvand-mer-av-solelen-sjalv.html) (2026-12-11, Solceller)
 - [Luft-luftvärmepump med direktverkande el – så samspelar de](https://nornytt.se/nyheter/2026-12-10-luftvarmepump-komplement-till-direktverkande-el.html) (2026-12-10, Luftvärmepump)
