@@ -126,3 +126,21 @@ footer .om{font-family:var(--serif);font-size:1.15rem;color:#fff;max-width:640px
   .hd{padding-top:6px;padding-bottom:6px}
 }
 @media (prefers-reduced-motion:reduce){.card,.btn{transition:none}.card:hover{transform:none}}
+
+/* Gemensamt veckobrev (nyhetsbrevsanmälan) */
+.nlb{max-width:780px;margin:40px auto 56px;padding:26px clamp(18px,4vw,32px);border-radius:18px;background:var(--paper,#FFFDF8);border:1px solid var(--line,#E7DFD0);box-shadow:var(--shadow,none);position:relative}
+.nlb h2{margin:0 0 8px;font-size:1.4rem;color:var(--skog,#2F4A3F)}
+.nlb>p{margin:0 0 14px;color:#45413a}
+.nlb .nlform{position:relative}
+.nlb .nlrow{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.nlb label{display:block;font-weight:600;font-size:.95rem;margin:0}
+.nlb input[type=email],.nlb select{display:block;width:100%;margin-top:6px;padding:11px 12px;border:1px solid #cfc6b4;border-radius:10px;font:inherit;background:#fff;color:var(--ink,#2B2A27)}
+.nlb label.c{display:flex;gap:9px;align-items:flex-start;font-weight:400;margin:14px 0}
+.nlb label.c input{width:auto;margin:5px 0 0;flex:none}
+.nlb .btn{cursor:pointer;font:inherit;font-weight:600;margin-top:4px}
+.nlb .btn[disabled]{opacity:.6;cursor:not-allowed}
+.nlb .fel{color:#9B1C1C;background:#FDECEC;border-left:4px solid #9B1C1C;padding:8px 12px;font-weight:600;margin:10px 0}
+.nlb .fel[hidden],.nlb .nlform[hidden],.nlb .nltack[hidden]{display:none}
+.nlb label.c span{flex:1 1 auto;min-width:0}
+.nlb .nltack{font-weight:600;color:var(--skog,#2F4A3F);margin:6px 0 0}
+@media (max-width:640px){.nlb .nlrow{grid-template-columns:1fr;gap:12px}.nlb{margin:28px auto 40px}}
